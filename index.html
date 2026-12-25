@@ -26,13 +26,15 @@ header{background:var(--red);color:#141210}
 header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px;align-items:center;padding-block:28px}
 h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 12px}
 header p{margin:0;max-width:34em}
+header a{color:inherit;text-underline-offset:3px}header a:hover{text-decoration-thickness:2px}
+header a:focus-visible{outline-color:#141210}
 #big{font-size:150px;height:180px;display:grid;place-items:center;overflow:hidden}
 #info{text-align:center;font-size:14px;line-height:1.4;min-height:4.2em;overflow-wrap:anywhere}
 @media(max-width:620px){header .w{grid-template-columns:minmax(0,1fr) 120px;gap:12px;padding-block:20px}#big{font-size:76px;height:92px}#info{font-size:13px}}
 </style>
 <header><div class="w">
 <div><h1>Noto Sans Symbols 2 記号一覧</h1>
-<p>記号をクリックするとコピーできます。Figmaに貼り付けたら、フォントを「Noto Sans Symbols 2」にしてください。<br><b id="total"></b></p></div>
+<p>記号をクリックするとコピーできます。Figmaに貼り付けたら、フォントを「<a href="https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2">Noto Sans Symbols 2</a>」にしてください。<br><b id="total"></b></p></div>
 <div><div id="big" class="g" aria-hidden="true">★</div><div id="info">BLACK STAR<br>U+2605</div></div>
 </div></header>
 <style>
