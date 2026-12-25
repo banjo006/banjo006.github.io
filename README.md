@@ -1,0 +1,45 @@
+# Noto Sans Symbols 2 記号一覧
+
+Google Fontsの「Noto Sans Symbols 2」に収録された2,947文字（空白と制御文字を除く）を並べた一覧ページです。記号をクリックするとコピーできます。
+
+**公開ページ：** https://banjo006.github.io/
+
+## できること
+
+- 日本語、英単語、文字コードで記号を検索（例：矢印、arrow、2605）
+- 文字、U+コード、HTML表記のいずれかでコピー
+- 複数の記号をためて、まとめてコピー
+- 矢印、図形・星、チェス、点字などの種類別に表示
+
+日本語での検索は、主な言葉と種類名に対応しています。
+
+## Figmaでの使い方
+
+1. 公開ページで記号をクリックしてコピーします。
+2. Figmaのテキストに貼り付けます。
+3. フォントを「Noto Sans Symbols 2」に変更します。
+
+## ファイル構成
+
+| ファイル | 内容 |
+|---|---|
+| `index.html` | ページ本体 |
+| `symbols.json` | 記号のデータ（文字コード、Unicode名、種類） |
+| `NotoSansSymbols2-Regular.woff2` | フォント（Google Fonts配布のTTFをWOFF2に変換） |
+| `OFL.txt` | フォントのライセンス全文 |
+
+`css`、`js`、`fonts`フォルダと`404.html`は以前のページのもので、記号一覧では使っていません。
+
+## 手元で開く
+
+`index.html`を直接開くと、ブラウザの制限で一覧を読み込めません。このフォルダで簡易サーバーを起動し、http://localhost:8000 を開いてください。
+
+```sh
+python3 -m http.server 8000
+```
+
+## ライセンス
+
+フォントは[SIL Open Font License 1.1](OFL.txt)で提供されています。
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)
