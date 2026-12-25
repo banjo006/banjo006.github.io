@@ -1,73 +1,116 @@
 <!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap Sample</title>
-    <!-- BootstrapのCSS読み込み -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <!-- jQuery読み込み -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-    <!-- BootstrapのJS読み込み -->
-    <script src="js/bootstrap.min.js"></script>
-  </head>
-  <body>
-    <h1>Hello,Icon design!</h1>
-        <h3>グロナビのメニュー</h3>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-dashboard" aria-hidden="true"></span> Dashboard</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-th-large" aria-hidden="true"></span> Space</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-import" aria-hidden="true"></span> Migrations</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-flash" aria-hidden="true"></span> DNS</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-folder-open" aria-hidden="true"></span> File Management</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-list-alt" aria-hidden="true"></span> Plan</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-credit-card" aria-hidden="true"></span> Billing</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-briefcase" aria-hidden="true"></span> Account</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-user" aria-hidden="true"></span> Users</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-cog" aria-hidden="true"></span> Settings</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-question-sign" aria-hidden="true"></span> Support</button>
-
-        <h3>Space内のメニュー</h3>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-flag" aria-hidden="true"></span> Project</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-star" aria-hidden="true"></span> Application</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-duplicate" aria-hidden="true"></span> Files</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-globe" aria-hidden="true"></span> Sites</button>
-
-        <h3>処理系のメニュー</h3>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-play" aria-hidden="true"></span> Start</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-refresh" aria-hidden="true"></span> Progress</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-stop" aria-hidden="true"></span> Stop</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-trash" aria-hidden="true"></span> Delete</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-exclamation-sign" aria-hidden="true"></span> Terminate</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-remove-sign" aria-hidden="true"></span> Cancel</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-cloud-upload" aria-hidden="true"></span> Generate</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-saved" aria-hidden="true"></span> Save</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-off" aria-hidden="true"></span> Login/Logout</button>
-        <button type="button" class="btn btn-default btn-lg">
-        <span class="glyphicon glyphicon-off" aria-hidden="true"></span> Signup/Signout</button>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noto Sans Symbols 2 記号一覧</title>
+<meta name="claude:search" content="Noto Sans Symbols 2 に収録された記号をすべて並べ、クリックでコピーできる日本語の一覧ページ。検索、種類別の移動、文字・コード・HTMLでのコピー、複数の記号をためてまとめてコピーする機能がある。朱色の見出しに大きな記号を表示する。記号表、文字パレット、グリフ一覧、symbol picker、character map。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Sym2;src:url(NotoSansSymbols2-Regular.woff2) format("woff2");font-display:block}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161413);--ink:light-dark(#141210,#f4efec);--soft:light-dark(#625a55,#b5aaa4);--line:light-dark(#e2dcd8,#3a3431);--hit:light-dark(#ffe3da,#4a2419);--red:#ff5a36}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",sans-serif;overflow-x:clip;padding-bottom:120px}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+.g{font-family:Sym2;font-variant-emoji:text;line-height:1.2}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #0a5cff;outline-offset:1px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--red);color:#141210}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px;align-items:center;padding-block:28px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 12px}
+header p{margin:0;max-width:34em}
+#big{font-size:150px;height:180px;display:grid;place-items:center;overflow:hidden}
+#info{text-align:center;font-size:14px;line-height:1.4;min-height:4.2em;overflow-wrap:anywhere}
+@media(max-width:620px){header .w{grid-template-columns:minmax(0,1fr) 120px;gap:12px;padding-block:20px}#big{font-size:76px;height:92px}#info{font-size:13px}}
+</style>
+<header><div class="w">
+<div><h1>Noto Sans Symbols 2 記号一覧</h1>
+<p>記号をクリックするとコピーできます。Figmaに貼り付けたら、フォントを「Noto Sans Symbols 2」にしてください。<br><b id="total"></b></p></div>
+<div><div id="big" class="g" aria-hidden="true">★</div><div id="info">BLACK STAR<br>U+2605</div></div>
+</div></header>
+<style>
+#bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.row{display:flex;gap:10px;padding-block:10px 6px;flex-wrap:wrap}
+#q{flex:1 1 200px;height:44px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);padding:0 12px;font-size:16px}
+#mode{height:44px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);padding:0 8px;font-size:16px}
+#nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:6px}
+#nav a{flex:none;color:inherit;text-decoration:none;font-size:14px;padding:10px 12px;border-radius:6px}
+#nav a:hover{background:var(--hit)}
+</style>
+<div id="bar"><div class="w">
+<div class="row"><input id="q" type="search" aria-label="記号を検索" placeholder="検索：矢印、星、arrow、2605 など">
+<select id="mode" aria-label="コピーする形式"><option value="c">文字をコピー</option><option value="u">U+コードをコピー</option><option value="h">HTML表記をコピー</option></select></div>
+<nav id="nav" aria-label="種類"></nav>
+</div></div>
+<style>
+section{padding-top:28px}
+h2{font-size:21px;margin:0 0 10px;line-height:1.3}h2 span{font-size:14px;font-weight:400;color:var(--soft);margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:1px}
+.grid button{height:60px;border:0;border-radius:6px;background:none;font-size:30px;padding:0;overflow:hidden;white-space:nowrap}
+.grid button:hover,.grid button.on{background:var(--hit)}
+#none{padding:40px 0}
+</style>
+<main class="w" id="main"><p id="none">読み込んでいます…</p></main>
+<style>
+#tray{position:fixed;inset:auto 0 0;z-index:3;background:#141210;color:#fff;border-top:1px solid #4a423e}
+#tray .w{display:flex;gap:8px;align-items:center;padding-block:10px;flex-wrap:wrap}
+#msg{flex:1 0 100%;font-size:14px;min-height:1.6em}
+#set{flex:1 1 160px;height:44px;font-size:22px;background:#2b2624;color:#fff;border:1px solid #6b605a;border-radius:6px;padding:0 10px;font-family:Sym2,"Noto Sans JP",sans-serif;font-variant-emoji:text}
+#tray button{height:44px;border-radius:6px;padding:0 14px;border:1px solid #8a7d76;background:none;color:#fff}
+#tray #copy{background:var(--red);border-color:var(--red);color:#141210;font-weight:700}
+</style>
+<div id="tray"><div class="w"><div id="msg" role="status">クリックした記号は、ここにもたまります。まとめてコピーできます。</div>
+<input id="set" aria-label="ためた記号"><button id="copy">まとめてコピー</button><button id="clear">消す</button></div></div>
+<script>
+{
+const $=i=>document.getElementById(i),main=$('main'),hex=c=>'U+'+c.toString(16).toUpperCase().padStart(4,'0');
+// 日本語の検索語 → Unicode名に含まれる英単語
+const JA={'矢印':'ARROW','星':'STAR','チェック':'CHECK','バツ':'BALLOT X|MULTIPLICATION|SALTIRE','丸':'CIRCLE','四角':'SQUARE','三角':'TRIANGLE','ひし形':'DIAMOND|LOZENGE','ハート':'HEART','花':'FLOWER|FLORETTE|ROSETTE','雪':'SNOW','太陽':'SUN','月':'MOON','天気':'CLOUD|SUN|RAIN|UMBRELLA|SNOW','電話':'TELEPHONE','メール':'ENVELOPE|MAIL','手紙':'ENVELOPE','はさみ':'SCISSORS','ハサミ':'SCISSORS','鉛筆':'PENCIL','ペン':'PEN|NIB','手':'HAND|INDEX','指':'INDEX|FINGER','時計':'CLOCK|WATCH|HOURGLASS','フォルダ':'FOLDER','ゴミ箱':'WASTEBASKET','虫眼鏡':'MAGNIFYING','検索':'MAGNIFYING','本':'BOOK','鍵':'KEY|LOCK','音':'SPEAKER|MUSIC|NOTE','再生':'PLAY|POINTING TRIANGLE|POINTING DOUBLE','数字':'DIGIT|NUMBER|NUMERAL','デジタル':'SEGMENTED DIGIT','時計の数字':'SEGMENTED DIGIT','点字':'BRAILLE','チェス':'CHESS','トランプ':'PLAYING CARD','麻雀':'MAHJONG','ドミノ':'DOMINO','十字':'CROSS','車':'CAR|AUTOMOBILE|VEHICLE','飛行機':'AIRPLANE','船':'SHIP|BOAT','人':'PERSON|MAN |WOMAN|FIGURE','顔':'FACE','パソコン':'COMPUTER','プリンタ':'PRINTER','カメラ':'CAMERA','電球':'BULB'};
+let items=[],by={},shown='c';
+const say=t=>$('msg').textContent=t;
+async function put(t,ok){try{await navigator.clipboard.writeText(t);say(ok)}catch(e){$('set').focus();$('set').select();say('自動コピーできませんでした。下の欄を選択してコピーしてください。')}}
+const show=x=>{$('big').textContent=x.m?'◌'+x.t:x.t;$('info').replaceChildren(x.n,document.createElement('br'),hex(x.c))};
+const save=()=>{try{localStorage.sym2=JSON.stringify(state())}catch(e){}};
+const state=()=>({q:$('q').value,mode:$('mode').value,set:$('set').value});
+function cell(x){const b=document.createElement('button');b.className='g';b.textContent=x.m?'◌'+x.t:x.t;b.title=x.n+'  '+hex(x.c);b.ariaLabel=x.n;b.dataset.c=x.c;return b}
+function draw(){
+  const q=$('q').value.trim(),Q=q.toUpperCase(),alt=(JA[q]||'').split('|').filter(Boolean),code=Q.replace(/^(U\+|0X)/,'');
+  const hit=x=>!q||x.g.includes(q)||x.t===q||x.n.includes(Q)||alt.some(a=>x.n.includes(a))||(/^[0-9A-F]{4,5}$/.test(code)&&hex(x.c)==='U+'+code);
+  const m=new Map();for(const x of items)if(!(q&&x.f)&&hit(x)){if(!m.has(x.g))m.set(x.g,[]);m.get(x.g).push(x)}
+  const out=[],nav=[];let i=0;
+  for(const[g,l]of m){const s=document.createElement('section'),h=document.createElement('h2'),n=document.createElement('span'),d=document.createElement('div'),a=document.createElement('a');
+    s.id='group-'+ ++i;h.textContent=g;n.textContent=l.length+'個';h.append(n);d.className='grid';d.append(...l.map(cell));s.append(h,d);out.push(s);
+    a.href='#'+s.id;a.textContent=g;nav.push(a)}
+  if(!out.length){const p=document.createElement('p');p.id='none';p.textContent='見つかりませんでした。「矢印」などの短い日本語か、arrow などの英単語で試してください。';out.push(p)}
+  main.replaceChildren(...out);$('nav').replaceChildren(...nav);
+}
+main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=by[b.dataset.c],m=$('mode').value;
+  main.querySelector('.on')?.classList.remove('on');b.classList.add('on');show(x);$('set').value+=x.t;save();
+  const t=m==='u'?hex(x.c):m==='h'?'&#x'+x.c.toString(16).toUpperCase()+';':x.t;put(t,'コピーしました：'+(m==='c'?x.n:t))});
+for(const ev of['mouseover','focusin'])main.addEventListener(ev,e=>{const b=e.target.closest('button');if(b)show(by[b.dataset.c])});
+$('q').addEventListener('input',()=>{draw();save();if(scrollY>$('bar').offsetTop)main.scrollIntoView()});
+$('mode').addEventListener('change',save);$('set').addEventListener('input',save);
+$('copy').addEventListener('click',()=>$('set').value?put($('set').value,'まとめてコピーしました'):say('まだ記号がたまっていません。'));
+$('clear').addEventListener('click',()=>{$('set').value='';save();say('消しました')});
+async function start(d){
+  if(!d?.mode)try{d=JSON.parse(localStorage.sym2)}catch(e){d={}}
+  $('q').value=d.q||'';$('mode').value=d.mode||'c';$('set').value=d.set||'';
+  try{const r=await fetch('symbols.json');const j=await r.json();
+    items=j.map(([c,n,g,k])=>({c,n,g,t:String.fromCodePoint(c),f:k===1,m:k===2}));
+    for(const x of items)by[x.c]=x;
+    $('total').textContent='収録文字 '+items.filter(x=>!x.f).length.toLocaleString()+'個（空白と制御文字を除く）';draw()
+  }catch(e){$('none').textContent='一覧を読み込めませんでした。ページを再読み込みしてください。'}
+}
+const hot=window.claude?.hot;hot?.snapshot?.(state);
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
 </html>
