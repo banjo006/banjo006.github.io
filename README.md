@@ -1,6 +1,6 @@
-# Noto Sans Symbols 2 記号一覧
+# Noto Sans Symbols 記号一覧
 
-Google Fontsの[Noto Sans Symbols 2](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2)に収録された2,947文字（空白と制御文字を除く）を並べた一覧ページです。記号をクリックするとコピーできます。
+Google Fontsの[Noto Sans Symbols](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols)と[Noto Sans Symbols 2](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2)に収録された3,719文字（重複、空白、制御文字を除く）を並べた一覧ページです。記号をクリックするとコピーできます。
 
 **公開ページ：** https://banjo006.github.io/
 
@@ -8,6 +8,7 @@ Google Fontsの[Noto Sans Symbols 2](https://fonts.google.com/noto/specimen/Noto
 
 - 日本語、英単語、文字コードで記号を検索（例：矢印、arrow、2605）
 - 文字、U+コード、HTML表記のいずれかでコピー
+- フォントごとに絞り込み
 - 複数の記号をためて、まとめてコピー
 - 矢印、図形・星、チェス、点字などの種類別に表示
 
@@ -17,16 +18,17 @@ Google Fontsの[Noto Sans Symbols 2](https://fonts.google.com/noto/specimen/Noto
 
 1. 公開ページで記号をクリックしてコピーします。
 2. Figmaのテキストに貼り付けます。
-3. フォントを「Noto Sans Symbols 2」に変更します。
+3. ページに表示されたフォント（Noto Sans Symbols または Noto Sans Symbols 2）に変更します。
 
-フォントが一覧に出ない場合は、[Google Fonts](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2)からダウンロードしてインストールしてください。
+フォントが一覧に出ない場合は、Google Fonts（[Symbols](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols)／[Symbols 2](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2)）からダウンロードしてインストールしてください。
 
 ## ファイル構成
 
 | ファイル | 内容 |
 |---|---|
 | `index.html` | ページ本体 |
-| `symbols.json` | 記号のデータ（文字コード、Unicode名、種類） |
+| `symbols.json` | 記号のデータ（文字コード、Unicode名、種類、収録フォント） |
+| `NotoSansSymbols-Variable.woff2` | フォント（Google Fonts配布のTTFをWOFF2に変換） |
 | `NotoSansSymbols2-Regular.woff2` | フォント（Google Fonts配布のTTFをWOFF2に変換） |
 | `OFL.txt` | フォントのライセンス全文 |
 | `404.html` | 存在しないURLを開いたときの画面 |
