@@ -27,8 +27,7 @@ Google Fontsの「Noto Sans Symbols 2」に収録された2,947文字（空白�
 | `symbols.json` | 記号のデータ（文字コード、Unicode名、種類） |
 | `NotoSansSymbols2-Regular.woff2` | フォント（Google Fonts配布のTTFをWOFF2に変換） |
 | `OFL.txt` | フォントのライセンス全文 |
-
-`css`、`js`、`fonts`フォルダと`404.html`は以前のページのもので、記号一覧では使っていません。
+| `404.html` | 存在しないURLを開いたときの画面 |
 
 ## 手元で開く
 
