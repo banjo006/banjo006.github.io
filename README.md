@@ -1,6 +1,6 @@
 # Noto Sans Symbols 2 記号一覧
 
-Google Fontsの「Noto Sans Symbols 2」に収録された2,947文字（空白と制御文字を除く）を並べた一覧ページです。記号をクリックするとコピーできます。
+Google Fontsの[Noto Sans Symbols 2](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2)に収録された2,947文字（空白と制御文字を除く）を並べた一覧ページです。記号をクリックするとコピーできます。
 
 **公開ページ：** https://banjo006.github.io/
 
@@ -18,6 +18,8 @@ Google Fontsの「Noto Sans Symbols 2」に収録された2,947文字（空白�
 1. 公開ページで記号をクリックしてコピーします。
 2. Figmaのテキストに貼り付けます。
 3. フォントを「Noto Sans Symbols 2」に変更します。
+
+フォントが一覧に出ない場合は、[Google Fonts](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2)からダウンロードしてインストールしてください。
 
 ## ファイル構成
 
