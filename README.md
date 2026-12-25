@@ -30,7 +30,9 @@ Google Fontsの[Noto Sans Symbols](https://fonts.google.com/noto/specimen/Noto+S
 | `symbols.json` | 記号のデータ（文字コード、Unicode名、種類、収録フォント） |
 | `NotoSansSymbols-Variable.woff2` | フォント（Google Fonts配布のTTFをWOFF2に変換） |
 | `NotoSansSymbols2-Regular.woff2` | フォント（Google Fonts配布のTTFをWOFF2に変換） |
+| `LICENSE` | ページのコードのライセンス（MIT） |
 | `OFL.txt` | フォントのライセンス全文 |
+| `UNICODE-LICENSE.txt` | 記号名データのライセンス全文 |
 | `404.html` | 存在しないURLを開いたときの画面 |
 
 ## 手元で開く
@@ -43,6 +45,14 @@ python3 -m http.server 8000
 
 ## ライセンス
 
-フォントは[SIL Open Font License 1.1](OFL.txt)で提供されています。
+対象ごとにライセンスが異なります。
 
-Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)
+| 対象 | ライセンス | 著作権表示 |
+|---|---|---|
+| ページのコード（`index.html`、`404.html`） | [MIT License](LICENSE) | Copyright (c) 2026 Koga Tatsuro |
+| フォント（`NotoSansSymbols-Variable.woff2`、`NotoSansSymbols2-Regular.woff2`） | [SIL Open Font License 1.1](OFL.txt) | Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols) |
+| `symbols.json`の記号名 | [Unicode License V3](UNICODE-LICENSE.txt) | Copyright © 2001–2026 Unicode, Inc. |
+
+`symbols.json`の種類分けなど、記号名以外の部分はMIT Licenseです。
+
+Noto is a trademark of Google LLC. このページはGoogleおよびUnicode, Inc.の公式のものではありません。
